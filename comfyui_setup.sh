@@ -43,8 +43,9 @@ echo "
 ----------------------------------------
 🐍 Initializing conda...
 ----------------------------------------"
-eval "$(/workspace/miniconda3/bin/conda shell.bash hook)"
-
+eval "$(/workspace/miniconda3/bin/conda shell.bash hook)" || source /workspace/miniconda3/etc/profile.d/conda.sh
+conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/main
+conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/r
 # Clone ComfyUI
 echo "
 ----------------------------------------
